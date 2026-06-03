@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "titre": "Exemple d’événement",
+    "date": "2024-01-01",
+    "description": "Ceci est un événement de test pour valider le backend."
+  }
+]

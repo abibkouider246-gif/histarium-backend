@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "type": "primaire",
+    "titre": "Source primaire d’exemple",
+    "extrait": "Extrait de la source primaire.",
+    "evenementId": 1
+  },
+  {
+    "id": 2,
+    "type": "secondaire",
+    "titre": "Source secondaire d’exemple",
+    "extrait": "Analyse secondaire de l’événement.",
+    "evenementId": 1
+  },
+  {
+    "id": 3,
+    "type": "historiographique",
+    "titre": "Source historiographique d’exemple",
+    "extrait": "Cadre interprétatif utilisé pour analyser l’événement.",
+    "evenementId": 1
+  }
+]

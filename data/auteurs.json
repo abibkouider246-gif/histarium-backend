@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "nom": "Auteur d’exemple",
+    "bio": "Auteur fictif utilisé pour tester le module auteurs.",
+    "origine": "Système"
+  }
+]

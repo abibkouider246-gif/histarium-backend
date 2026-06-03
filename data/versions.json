@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "evenementId": 1,
+    "recitId": 1,
+    "contenu": "Version initiale du récit pour l’événement 1.",
+    "date": "2024-01-01"
+  }
+]
