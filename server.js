@@ -39,6 +39,15 @@ app.get('/stories', (req, res) => {
   ]);
 });
 
+// 🔥 Point de Vérité — ROUTE OFFICIELLE
+app.get('/point-de-verite', (req, res) => {
+  res.json({
+    configuration: "Configuration générée automatiquement par l’Histarium.",
+    domaines: ["politique", "social", "culturel"],
+    structures: ["structure A", "structure B", "structure C"]
+  });
+});
+
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
   console.log("Histarium backend running on port " + PORT);
